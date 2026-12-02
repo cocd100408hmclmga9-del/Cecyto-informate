@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Reportes - CECyTO Infórmate</title>
+    <link href="https://jsdelivr.net" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+  </head>
+  <body>
+
+
+    <header>
+      <nav class="navbar navbar-expand-lg navbar-dark bg-success">
+        <div class="container">
+          <a class="navbar-brand" href="base.html">CECyTO Infórmate</a>
+
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#menuPrincipal"
+            aria-controls="menuPrincipal"
+            aria-expanded="false"
+            aria-label="Mostrar navegación"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="menuPrincipal">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item">
+                <a class="nav-link" href="base.html">Inicio</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" href="reportes.html">Reportes</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-warning" href="login.html" id="btnCerrarSesion">Cerrar Sesión</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container my-4">
+      
+      <div class="mb-4">
+        <h2>Historial de Reportes e Inasistencias</h2>
+        <p class="text-muted">
+          Bienvenido estudiante del <strong>CECyTEM Plantel Toluca 1</strong>. En esta sección puedes consultar el detalle de tus faltas, retardos y verificar si te acercas al límite permitido por asignatura.
+        </p>
+      </div>
+
+      
+      <div class="alert alert-warning" role="alert">
+        <strong>Aviso importante sobre el límite de faltas:</strong> Recuerda que para conservar tu derecho a evaluación ordinaria debes cumplir con al menos el <strong>80% de asistencia</strong> por parcial. Acumular <strong>3 o más faltas injustificadas</strong> en una misma materia puede afectar tu calificación.
+      </div>
+
+      
+      <div class="row g-3 mb-4 text-center">
+        <div class="col-md-4">
+          <div class="card">
+            <div class="card-body">
+              <h6 class="text-muted">Faltas Acumuladas</h6>
+              <h3 class="mb-0" id="totalFaltas">--</h3>
+              <small class="text-muted">Límite por parcial: 3</small>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card">
+            <div class="card-body">
+              <h6 class="text-muted">Retardos</h6>
+              <h3 class="mb-0" id="totalRetardos">--</h3>
+              <small class="text-muted">3 retardos = 1 falta</small>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card">
+            <div class="card-body">
+              <h6 class="text-muted">General</h6>
+              <h3 class="mb-0" id="estatusGeneral">--</h3>
+              <small class="text-muted">Estado académico</small>
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+      <h5 class="mb-3"> Incidencias Registradas</h5>
+      <div class="table-responsive">
+        <table class="table table-bordered align-middle">
+          <thead class="table-success">
+            <tr>
+              <th>Fecha</th>
+              <th>Asignatura</th>
+              <th>Docente</th>
+              <th>Tipo</th>
+              <th>Límite en Materia</th>
+            </tr>
+          </thead>
+          <tbody id="tablaReportes">
+            <tr>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+            </tr>
+            <tr>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+            </tr>
+            <tr>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+              <td>&nbsp;</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+    </main>
+
+    <script src="https://jsdelivr.net" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+  </body>
+</html>
